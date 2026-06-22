@@ -1,0 +1,6 @@
+incident_id,service,environment,alert_type,severity,message,timestamp
+INC-001,payment-api,production,high_cpu,high,CPU above 90 percent for 15 minutes,2026-06-19T10:15:00
+INC-002,frontend-gateway,production,api_5xx,critical,5xx errors increased after deployment,2026-06-19T11:00:00
+INC-003,orders-db,production,db_latency,high,Database query latency exceeded threshold,2026-06-19T12:30:00
+INC-004,auth-service,production,memory_leak,medium,Memory usage continuously increasing,2026-06-19T13:45:00
+INC-005,unknown,production,unknown,medium,Users reporting intermittent issues with application access,2026-06-19T14:15:00

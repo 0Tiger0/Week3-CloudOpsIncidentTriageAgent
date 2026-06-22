@@ -1,0 +1,34 @@
+[
+    {
+        "service": "payment-api",
+        "owner": "Cloud Operations",
+        "team": "Payments Engineering",
+        "environment": "production",
+        "on_call": "payments-oncall@company.com",
+        "criticality": "high"
+    },
+    {
+        "service": "frontend-gateway",
+        "owner": "Platform Team",
+        "team": "Web Engineering",
+        "environment": "production",
+        "on_call": "platform-oncall@company.com",
+        "criticality": "critical"
+    },
+    {
+        "service": "orders-db",
+        "owner": "Database Team",
+        "team": "Data Engineering",
+        "environment": "production",
+        "on_call": "db-oncall@company.com",
+        "criticality": "high"
+    },
+    {
+        "service": "auth-service",
+        "owner": "Identity Team",
+        "team": "Security Engineering",
+        "environment": "production",
+        "on_call": "identity-oncall@company.com",
+        "criticality": "medium"
+    }
+]

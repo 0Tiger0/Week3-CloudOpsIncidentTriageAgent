@@ -1,0 +1,15 @@
+{"timestamp":"2026-06-19T10:12:00","service":"payment-api","level":"ERROR","message":"CPU utilization exceeded 92 percent"}
+{"timestamp":"2026-06-19T10:13:00","service":"payment-api","level":"WARNING","message":"Request queue depth increased to 450"}
+{"timestamp":"2026-06-19T10:14:00","service":"payment-api","level":"ERROR","message":"Response latency increased to 1800ms"}
+
+{"timestamp":"2026-06-19T11:00:00","service":"frontend-gateway","level":"ERROR","message":"HTTP 502 errors increased after deployment v2.3.1"}
+{"timestamp":"2026-06-19T11:02:00","service":"frontend-gateway","level":"ERROR","message":"Service dependency timeout"}
+{"timestamp":"2026-06-19T11:04:00","service":"frontend-gateway","level":"ERROR","message":"Rollback recommended due to elevated 5xx rate"}
+
+{"timestamp":"2026-06-19T12:28:00","service":"orders-db","level":"WARNING","message":"Average query latency exceeded 2000ms"}
+{"timestamp":"2026-06-19T12:29:00","service":"orders-db","level":"ERROR","message":"Connection pool saturation detected"}
+{"timestamp":"2026-06-19T12:30:00","service":"orders-db","level":"ERROR","message":"Slow query detected on orders table"}
+
+{"timestamp":"2026-06-19T13:40:00","service":"auth-service","level":"WARNING","message":"Memory usage increased to 85 percent"}
+{"timestamp":"2026-06-19T13:42:00","service":"auth-service","level":"WARNING","message":"Garbage collection activity elevated"}
+{"timestamp":"2026-06-19T13:45:00","service":"auth-service","level":"ERROR","message":"Possible memory leak detected"}

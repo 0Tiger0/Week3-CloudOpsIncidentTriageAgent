@@ -1,0 +1,6 @@
+incident_id,service,cpu_percent,memory_percent,latency_ms,error_rate_percent,request_count
+INC-001,payment-api,92,68,1800,2.5,12000
+INC-002,frontend-gateway,55,61,2400,18.7,18000
+INC-003,orders-db,79,74,3200,4.2,9000
+INC-004,auth-service,62,91,950,1.1,7000
+INC-005,unknown,0,0,0,0,0
